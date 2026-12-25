@@ -1,5 +1,5 @@
 {
-  "name": "eco-human-resources-audit-registry",
+  "name": "@eco/human-resources-audit-registry",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
